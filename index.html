@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yamaguchi</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" /> 
+</head>
+<body>
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <section id="slide-1">
+          <h2 class="slide-1-title">ФЕН И СТАЙЛЕР<br>в уникальном дизайне</h2>
+          <div class="slide-1-content">
+            <div class="slide-1-left">
+              <h5 class="slide-1-side-label">Фен</h5>
+              <img class="slide-1-side-img" src="img/slide-1-left.png" alt="фен">
+            </div>
+            <div class="slide-1-center">
+              <h4 class="slide-1-center-label">2 в 1</h4>
+              <img class="slide-1-center-img" src="img/slide-1-center.png" alt="2 в 1">
+            </div>
+            <div class="slide-1-right">
+              <h5 class="slide-1-side-label">Стайлер</h5>
+              <img class="slide-1-side-img" src="img/slide-1-right.png" alt="стайлер">
+            </div>
+          </div>
+          <img class="slide-1-background-left" src="img/slide-1-left-background.svg">
+          <img class="slide-1-background-top" src="img/slide-1-top-background.svg">
+          <img class="slide-1-background-right" src="img/slide-1-right-background.svg">
+        </section>
+      </div>
+      <div class="swiper-slide">
+        <section id="slide-2">
+          <div class="slide-2-star">
+            Не тяжелее<br>чашки кофе
+            <img class="slide-2-star-background" src="img/star-main.svg">
+          </div>
+          <div class="slide-2-content">
+            <h2 class="slide-2-title">супер-<br>лёгкий</h2>
+            <p class="slide-2-text">Уменьшает усталость рук при сушке волос, делая процедуру удобной и приятной даже после напряжённого рабочего дня.</p>
+            <div class="slide-2-weight">500 г</div>
+          </div>
+          <img class="slide-2-background" src="img/slide-2-img.png" alt="чашка кофе">
+          <img class="slide-2-background-left" src="img/slide-2-left-background.svg">
+        </section>
+      </div>
+      <div class="swiper-slide">
+        <section id="slide-3">
+          <div class="slide-3-content">
+            <h2 class="slide-2-title">супер-<br>компактный</h2>
+            <p class="slide-2-text">Благодаря складной конструкции — он легко убирается в сумочку и его можно брать в путешествия</p>
+            <img class="slide-3-img" src="img/slide-3-img.png" alt="компактный">
+          </div>
+          <img class="slide-3-background" src="img/slide-3-background-img.png">
+          <img class="slide-3-bag" src="img/slide-3-bag-img.svg">
+          <img class="slide-3-background-left" src="img/slide-3-left-background.svg">
+          <img class="slide-3-background-right" src="img/slide-3-right-background.svg">
+        </section>
+      </div>
+      <div class="swiper-slide">
+        <section id="slide-4">
+          <div class="slide-4-top">
+            <h2 class="slide-4-title">Для ценителей комфорта <br>и качества в уходе за волосами</h2>
+            <h3 class="slide-4-model">Бесщеточный мотор BLDC</h3>
+          </div>
+          <div class="slide-4-star">
+            Салонная<br>мощность
+            <img class="slide-4-star-background" src="img/star-main.svg">
+          </div>
+          <img class="slide-background" src="img/slide-4-background.png">
+        </section>
+      </div>
+      <div class="swiper-slide">
+        <section id="slide-5">
+          <h2 class="slide-5-title">Сила ионов</h2>
+          <div class="slide-5-star-wrapper additional-star">
+            <div class="slide-5-star">
+              <p class="slide-5-star-text">
+                <span class="slide-5-star-quantity">Миллион</span>
+                положительных<br>ионов
+              </p>
+              <img class="slide-5-ion-1" src="img/slide-5-ion-1.svg">
+              <img class="slide-5-ion-2" src="img/slide-5-ion-2.svg">
+              <img class="slide-5-star-background" src="img/star-slide-5.svg">
+            </div>
+          </div>
+          <div class="slide-5-star-wrapper main-star">
+            <div class="slide-5-star">
+              <p class="slide-5-star-text">
+                <span class="slide-5-star-quantity">2 миллиона</span>
+                отрицательных<br>ионов
+              </p>
+              <img class="slide-5-ion-3" src="img/slide-5-ion-3.svg">
+              <img class="slide-5-ion-4" src="img/slide-5-ion-4.svg">
+              <img class="slide-5-ion-5" src="img/slide-5-ion-5.svg">
+              <img class="slide-5-star-background" src="img/star-main.svg">
+            </div>
+          </div>
+          <img class="slide-background" src="img/slide-5-background.png">
+        </section>
+      </div>
+      <div class="swiper-slide">
+        <section id="slide-6">
+          <p>Этот слайд сделать не успел, но не зря же я столько времени убил на плавное переключение с шестью слайдами при видимых пяти. Так что слайд пусть останется с:</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="pagination-wrapper">
+    <div class="pagination-container" id="pagination"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    const headings = [
+      'фен-стайлер \n2 в 1',
+      'суперлёгкий',
+      'суперкомпактный',
+      'инновационный \nяпонский мотор',
+      'эффект салонного \nламинирования',
+      '9 персональных настроек: \nот классики до креатива'
+    ];
+
+    const slotAngles = [
+      -90,
+      -75,
+      -60,
+      -10,
+      -170,
+      -120,
+      -105,
+    ];
+
+    const total = 6;
+    const radius = 425;
+    const duration = 1500;
+
+    const swiper = new Swiper('.swiper', {
+      loop: true,
+      speed: duration,
+      direction: 'vertical',
+    });
+
+    const onClicks = [];
+
+    for(let i = 0; i <= total; i++) {
+      onClicks.push(() => {
+        swiper.slideTo(i);
+      })
+    }
+
+    const container = document.getElementById('pagination');
+    const bullets = [];
+    for (let i = 0; i < total + 1; i++) {
+      const index = i == 4 ? 3 : (i < 4 ? i : i - 1);
+      const bullet = document.createElement('div');
+      bullet.className = 'bullet';
+      bullet.dataset.index = index;
+      bullet.dataset.slot = i;
+      const iconContainer = document.createElement('div');
+      iconContainer.className = 'bullet-icon-container';
+      const icon = document.createElement('img');
+      icon.src = `img/slide${index + 1}.svg`;
+      icon.alt = 'иконка меню';
+      iconContainer.appendChild(icon);
+      const heading = document.createElement('h3');
+      heading.textContent = headings[index];
+      heading.className = 'bullet-heading';
+      iconContainer.appendChild(heading);
+      bullet.appendChild(iconContainer);
+      container.appendChild(bullet);
+      bullets.push(bullet);
+      bullet.addEventListener('click', onClicks[index]);
+    }
+
+    function angleToXY(angleDeg) {
+        const rad = (angleDeg + 90) * Math.PI / 180;
+        return {
+            x: radius * Math.cos(rad),
+            y: radius * Math.sin(rad)
+        };
+    }
+
+    let currentActive = 0;
+
+    function update(activeIndex) {
+      let diff = currentActive - activeIndex;
+      const distanceBackwards = total - activeIndex + currentActive;
+      const distanceForward = total - currentActive + activeIndex;
+
+      if(currentActive > activeIndex && Math.abs(diff) > distanceForward) {
+        diff = -distanceForward;
+      } else if (currentActive < activeIndex && Math.abs(diff) > distanceBackwards) {
+        diff = distanceBackwards;
+      }
+
+      currentActive = activeIndex;
+      const direction = diff > 0;
+      const interval = Math.abs(duration / diff);
+
+      for(let i = 0; direction ? i < diff : i > diff; direction ? i++ : i--) {
+        window.setTimeout(() => {
+          bullets.forEach(bullet => {
+            const slot = parseInt(bullet.dataset.slot);
+            let index = parseInt(bullet.dataset.index);
+            bullet.removeEventListener('click', onClicks[index]);
+
+            if(direction && slot == 3) {
+              index == 0 ? index = total - 1 : index--;
+            } else if(!direction && slot == 4) {
+              index == total - 1 ? index = 0 : index++;
+            }
+
+            bullet.dataset.index = index;
+            bullet.querySelector('img').src = `img/slide${index + 1}.svg`;
+            bullet.querySelector('h3').textContent = headings[index];
+
+            let newSlot = slot + (direction ? 1 : -1);
+            if(newSlot < 0) {
+              newSlot = total;
+            } else if(newSlot >= total + 1) {
+              newSlot = 0;
+            }
+            bullet.dataset.slot = newSlot;
+            const angle = slotAngles[newSlot];
+            const pos = angleToXY(angle);
+            
+            bullet.style.transition = `all ${interval}`;
+            bullet.style.transform = `translate(calc(-50% + ${pos.x}px), calc(-50% + ${pos.y}px))`;
+            bullet.className = `bullet ${newSlot == 0 ? 'active' : ''}`;
+            bullet.addEventListener('click', onClicks[index]);
+          });
+        }, i == 0 ? 0 : interval)
+      }
+    }
+
+    swiper.on('slideChange', () => {
+      update(swiper.activeIndex);
+    });
+
+    bullets.forEach((bullet, i) => {
+      const slot = parseInt(bullet.dataset.slot);
+      const angle = slotAngles[slot];
+      const pos = angleToXY(angle);
+      bullet.style.transform = `translate(calc(-50% + ${pos.x}px), calc(-50% + ${pos.y}px))`;
+      bullet.className = `bullet ${slot == 0 ? 'active' : ''}`;
+    });
+  </script>
+</body>
+</html>

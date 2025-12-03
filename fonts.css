@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Euclid Circular A";
+  src: url("fonts/EuclidCircularA-SemiBold.woff") format("woff");
+  font-weight: SemiBold;
+}
+@font-face {
+  font-family: "Euclid Circular A";
+  src: url("fonts/EuclidCircularA-Medium.woff") format("woff");
+  font-weight: Medium;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-Medium.ttf") format("ttf");
+  font-weight: Medium;
+}/*# sourceMappingURL=fonts.css.map */
